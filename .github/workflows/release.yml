@@ -16,6 +16,6 @@ jobs:
     permissions:
       contents: write
       checks: read
-    uses: minjungsung/.github/.github/workflows/release.yml@eb2ee4534dfc86ec451b360e5214a10a49dc661e
+    uses: minjungsung/.github/.github/workflows/release.yml@842e52c5024a3f9a84f66291689df85a6be22099
     with:
       version: ${{ github.event.inputs.version || github.ref_name }}
